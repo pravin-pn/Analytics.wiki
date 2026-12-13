@@ -1,12 +1,59 @@
-Welcome to the Analytics wiki!
+# Analytics Hub
 
-[Department](Home) / [Teams](Teams) / [Weekly sales](Sales-demo)
+Choose a team to explore its projects. Each report page includes a question to resolve and an example acceptance check.
 
-# Analytics department • demo
+| Team | Role | Directory |
+|---|---|---|
+| [Enterprise Analytics Team](Enterprise-Analytics-Team) | Hub | [About](About-Enterprise-Analytics) · [Projects](Enterprise-Analytics-Projects) |
+| [RLC Team](RLC-Team) | Spoke | [About](About-RLC) · [Projects](RLC-Projects) |
+| [L&C Team](L-and-C-Team) | Spoke | [About](About-L-and-C) · [Projects](L-and-C-Projects) |
 
-Fictional example. No real business data belongs here.
+## Project directory
 
-- [Team directory](Teams) → [Weekly sales](Sales-demo)
+
+
+### [Enterprise Analytics Team](Enterprise-Analytics-Team)
+
+- [About Enterprise Analytics](About-Enterprise-Analytics)
+- [Projects](Enterprise-Analytics-Projects)
+    - [TTC Corporate Dashboard](TTC-Corporate-Dashboard)
+        - [Daily Sales](Daily-Sales)
+        - [Sales Forecast](Sales-Forecast)
+        - [Inventory Analytics](Inventory-Analytics)
+        - [Sales per Employee](Sales-per-Employee)
+    - [SIOP Analytics](SIOP-Analytics)
+        - [MPS Attainment](MPS-Attainment)
+        - [Schedule Adherence](Schedule-Adherence)
+        - [Planning Alignment](Planning-Alignment)
+        - [Demand Forecast Accuracy](Demand-Forecast-Accuracy)
+        - [Demand Forecast Alignment](Demand-Forecast-Alignment)
+    - [Goto Market Analytics](Goto-Market-Analytics)
+        - [Sales Discount](Sales-Discount)
+        - [Sales Allowance](Sales-Allowance)
+
+### [RLC Team](RLC-Team)
+
+- [About RLC](About-RLC)
+- [Projects](RLC-Projects)
+    - [Dealer Report](Dealer-Report)
+    - [Loan Analytics](Loan-Analytics)
+
+### [L&C Team](L-and-C-Team)
+
+- [About L&C](About-L-and-C)
+- [Projects](L-and-C-Projects)
+    - [Daily L&C Sales](Daily-L-and-C-Sales)
+    - [Inventory Health](Inventory-Health)
+
+---
+
+## Training example
+
+[Weekly sales demo](Sales-demo) · [Demo teams](Teams) · [Delivery log](Delivery) · [Board setup](Project)
+
+This fictional example is separate from the team directory. Use only synthetic information in the public Wiki.
+
+
 - [Portfolio](https://github.com/pravin-pn/Analytics/issues?q=label%3Aportfolio) · [Blocked work](https://github.com/pravin-pn/Analytics/issues?q=is%3Aopen+label%3Ablocked) · [Decisions](https://github.com/pravin-pn/Analytics/issues?q=label%3Adecision)
 - [Idea queue](https://github.com/pravin-pn/Analytics/issues?q=label%3Aidea) · [Submit an idea](https://github.com/pravin-pn/Analytics/issues/new?template=idea.md) · [Milestones](https://github.com/pravin-pn/Analytics/milestones)
 - [Board configuration](Project)
