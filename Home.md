@@ -61,3 +61,7 @@ This fictional example is separate from the team directory. Use only synthetic i
 - [Board configuration](Project)
 
 Every Monday the pilot lead checks for duplicates and missing owners. Each division votes on value and urgency. Record accepted, deferred with a revisit date, or declined with a reason. Only accepted items receive a milestone.
+
+## Cross-team tracking
+
+[All department issue views](Project) · [Leadership summary](https://github.com/pravin-pn/Analytics/issues?q=is%3Aissue%20label%3Ademo%20label%3Aportfolio) · [Decisions](https://github.com/pravin-pn/Analytics/issues?q=is%3Aissue%20label%3Ademo%20label%3Adecision) · [Central intake](https://github.com/pravin-pn/Analytics/issues?q=is%3Aissue%20label%3Ademo%20label%3Aidea)

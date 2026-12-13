@@ -17,3 +17,5 @@ Record the agreed definition, intended audience and scope in the approved projec
 Track the result, reviewer, release decision and support owner in the project record. Use synthetic examples only on this public Wiki.
 
 [Back to RLC Projects](RLC-Projects)
+
+[Track this fictional review in issue #27](https://github.com/pravin-pn/Analytics/issues/27)

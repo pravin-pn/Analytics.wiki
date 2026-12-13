@@ -11,3 +11,5 @@ What cutoff and time zone define the sales day?
 ## [Inventory Health](Inventory-Health)
 
 How should stock age and slow movement be classified?
+
+[Team issue queue](https://github.com/pravin-pn/Analytics/issues?q=is%3Aissue%20label%3Ademo%20label%3Alc) · [All department issue views](Project)

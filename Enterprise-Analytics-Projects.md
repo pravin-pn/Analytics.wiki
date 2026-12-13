@@ -23,3 +23,5 @@
 
 - [Sales Discount](Sales-Discount)
 - [Sales Allowance](Sales-Allowance)
+
+[Team issue queue](https://github.com/pravin-pn/Analytics/issues?q=is%3Aissue%20label%3Ademo%20label%3Aenterprise) · [All department issue views](Project)

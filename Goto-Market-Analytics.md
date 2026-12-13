@@ -8,3 +8,5 @@ Select a report to review its requirements and delivery checks.
 
 - [Sales Discount](Sales-Discount)
 - [Sales Allowance](Sales-Allowance)
+
+[Track this fictional review in issue #24](https://github.com/pravin-pn/Analytics/issues/24)

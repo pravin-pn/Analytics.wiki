@@ -11,3 +11,5 @@ Select a report to review its requirements and delivery checks.
 - [Planning Alignment](Planning-Alignment)
 - [Demand Forecast Accuracy](Demand-Forecast-Accuracy)
 - [Demand Forecast Alignment](Demand-Forecast-Alignment)
+
+[Track this fictional review in issue #18](https://github.com/pravin-pn/Analytics/issues/18)

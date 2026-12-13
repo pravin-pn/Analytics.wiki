@@ -11,3 +11,5 @@ How should transactions be assigned to dealers?
 ## [Loan Analytics](Loan-Analytics)
 
 Which balances belong in the reporting period?
+
+[Team issue queue](https://github.com/pravin-pn/Analytics/issues?q=is%3Aissue%20label%3Ademo%20label%3Arlc) · [All department issue views](Project)
