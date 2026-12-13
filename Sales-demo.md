@@ -4,6 +4,8 @@ Welcome to the Analytics wiki!
 
 # Weekly net sales • S01
 
+**Fictional example** — Two managers bring different weekly totals to a sales meeting. One includes a credit and the other reports gross invoices. The pilot follows their attempt to produce a single figure that both divisions can explain, from the first policy question through testing and handover.
+
 **Amber** · Pilot lead · 4 Jan – 12 Feb 2027 · Fictional schedule
 
 Managers need a weekly figure that reconciles across divisions. The [parent issue](https://github.com/pravin-pn/Analytics/issues/1) holds progress. The hub needs a posting-week decision by 15 January. Until then the report is a prototype.

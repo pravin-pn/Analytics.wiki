@@ -2,6 +2,8 @@
 
 # Daily L&C Sales
 
+**Fictional example** — Two branches submit their closing files an hour apart. A supervisor who opens the report early sees one branch with no sales. A last-refresh indicator helps her distinguish a missing file from a genuine day with zero transactions.
+
 ## Requirements
 
 What cutoff and time zone define the sales day?

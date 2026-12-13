@@ -2,6 +2,8 @@
 
 # Loan Analytics
 
+**Fictional example** — A sample portfolio opens with $50,000 outstanding. New advances add $8,000 and principal repayments reduce the balance by $3,000. With no other adjustments, the analyst expects a closing principal balance of $55,000 and investigates any difference.
+
 ## Requirements
 
 Which balances belong in the reporting period?

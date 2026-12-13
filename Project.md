@@ -1,5 +1,7 @@
 # Sales pilot board
 
+**Fictional example** — At the weekly pilot review, the lead starts with work waiting for a decision. A credit policy question is holding up reconciliation, while a request for currency conversion can wait. The board gives the team a place to separate those two conversations.
+
 [Department](Home) · [Sales](Sales-demo)
 
 Run `python setup_project.py` from the repository with GitHub CLI signed in as pravin-pn with project write access. This creates a user Project and links the repository. Pass an existing pilot Project number to resume.

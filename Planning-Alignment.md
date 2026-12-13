@@ -2,6 +2,8 @@
 
 # Planning Alignment
 
+**Fictional example** — Sales plans by calendar month while a plant schedules by production week. A week spanning March and April appears twice when the two plans are combined. The planning team maps each day to one reporting period before reviewing capacity.
+
 ## Requirements
 
 Which planning versions and time periods should match?

@@ -2,6 +2,8 @@
 
 # SIOP Analytics
 
+**Fictional example** — A spring promotion brings forward three weeks of demand. In the sales, inventory and operations planning meeting, commercial and production leads compare the revised forecast with available capacity. They need to decide whether to shift production, move stock or adjust the promotion date.
+
 Select a report to review its requirements and delivery checks.
 
 - [MPS Attainment](MPS-Attainment)

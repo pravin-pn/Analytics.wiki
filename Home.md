@@ -1,5 +1,7 @@
 # Analytics Hub
 
+**Fictional example** — A sales manager arrives at the Monday review with a puzzle. Orders are up, yet the warehouse still has more inventory than expected. The examples in this Wiki follow questions like this from a division’s first observation to a shared report and a decision about what to do next.
+
 Choose a team to explore its projects. Each report page includes a question to resolve and an example acceptance check.
 
 | Team | Role | Directory |

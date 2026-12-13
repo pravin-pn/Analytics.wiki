@@ -2,6 +2,8 @@
 
 # L&C Projects
 
+**Fictional example** — A branch lead uses daily sales to spot a sudden increase in demand and inventory health to check how long current stock will last. Reading the reports together helps distinguish a short promotion from a recurring replenishment problem.
+
 ## [Daily L&C Sales](Daily-L-and-C-Sales)
 
 What cutoff and time zone define the sales day?

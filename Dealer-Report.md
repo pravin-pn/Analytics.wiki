@@ -2,6 +2,8 @@
 
 # Dealer Report
 
+**Fictional example** — A dealer operating two branches submits orders under a single billing account. The field representative needs separate branch trends while the regional lead needs one dealer total. The analyst checks that rolling up both branches counts each invoice once.
+
 ## Requirements
 
 How should transactions be assigned to dealers?

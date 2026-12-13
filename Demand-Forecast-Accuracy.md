@@ -2,6 +2,8 @@
 
 # Demand Forecast Accuracy
 
+**Fictional example** — A planner predicted 100 units for the east region and 100 for the west. Actual demand was 80 and 120. The total forecast was exact, yet each region missed by 20 units. Reviewing both errors helps the team decide where to position stock.
+
 ## Requirements
 
 Which forecast horizon and accuracy measure should be used?

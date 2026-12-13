@@ -2,6 +2,8 @@
 
 # Sales per Employee
 
+**Fictional example** — A seasonal hiring campaign increases staffing halfway through a quarter. The finance analyst compares sales per employee using average headcount and closing headcount, then explains how the choice affects comparisons with the previous quarter.
+
 ## Requirements
 
 Which employee count and sales period belong in the ratio?

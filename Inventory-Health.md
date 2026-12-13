@@ -2,6 +2,8 @@
 
 # Inventory Health
 
+**Fictional example** — One location has 60 units left and sells about five per week. Another has the same quantity but sells 20 per week. The planner compares 12 weeks of cover with three and considers moving stock before placing another order.
+
 ## Requirements
 
 How should stock age and slow movement be classified?

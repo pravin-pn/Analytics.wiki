@@ -2,6 +2,8 @@
 
 # Schedule Adherence
 
+**Fictional example** — A line finishes its full weekly volume on Friday, but a batch needed for Wednesday’s truck leaves two days late. The scheduler reviews planned and actual completion times to identify which orders missed their shipping windows.
+
 ## Requirements
 
 What timing tolerance counts as on schedule?

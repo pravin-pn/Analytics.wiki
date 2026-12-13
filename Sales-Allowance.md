@@ -2,6 +2,8 @@
 
 # Sales Allowance
 
+**Fictional example** — A distributor qualifies for a $2 allowance on each of 500 eligible units. When 25 units are returned, the analyst checks whether the agreement reduces the allowance by $50 and which period should reflect the adjustment.
+
 ## Requirements
 
 When should an allowance be recognized?

@@ -2,6 +2,8 @@
 
 # Sales Discount
 
+**Fictional example** — A dealer receives a 10% discount on a $100 item followed by a further 5% promotion. Applying the second discount to the reduced price gives $85.50. The pricing analyst checks the invoice against the agreed order of discounts before reporting the effective rate.
+
 ## Requirements
 
 What price forms the basis for a discount?

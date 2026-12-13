@@ -2,6 +2,8 @@
 
 # TTC Corporate Dashboard
 
+**Fictional example** — During a monthly review, the leadership team sees sales tracking ahead of forecast while inventory rises. Comparing the two measures by product family reveals that the fastest sellers and the items filling the warehouse belong to different lines. The team asks planners to review the slower line first.
+
 Select a report to review its requirements and delivery checks.
 
 - [Daily Sales](Daily-Sales)

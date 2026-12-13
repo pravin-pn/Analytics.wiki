@@ -2,6 +2,8 @@
 
 # Enterprise Analytics Projects
 
+**Fictional example** — A director investigating a slow quarter starts with the corporate dashboard to see where sales fell. She checks the planning reports for stock shortages and the commercial reports for price changes. Each project answers a different part of the same business question.
+
 ## [TTC Corporate Dashboard](TTC-Corporate-Dashboard)
 
 - [Daily Sales](Daily-Sales)

@@ -2,6 +2,8 @@
 
 # MPS Attainment
 
+**Fictional example** — The master production schedule calls for 1,000 units this week. The plant completes 950, including 100 units of a different model. A planner compares output by model to see how much of the original commitment the plant actually met.
+
 ## Requirements
 
 Which version of the master production schedule sets the target?

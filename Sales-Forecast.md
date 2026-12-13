@@ -2,6 +2,8 @@
 
 # Sales Forecast
 
+**Fictional example** — A regional lead raises the April estimate from 800 units to 950 after a dealer confirms a promotion. The analyst keeps both versions so the team can compare actual sales with the original commitment and the revised outlook at month-end.
+
 ## Requirements
 
 Which forecast version should users compare with actual sales?

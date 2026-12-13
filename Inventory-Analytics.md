@@ -2,6 +2,8 @@
 
 # Inventory Analytics
 
+**Fictional example** — A distribution center lists 500 units on hand, but 80 are reserved and 20 more await inspection. If those groups do not overlap, only 400 units are available for new orders. The warehouse lead uses that distinction before promising a shipment.
+
 ## Requirements
 
 Which stock categories count as available?

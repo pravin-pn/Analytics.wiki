@@ -2,6 +2,8 @@
 
 # Delivery and evidence
 
+**Fictional example** — A release reviewer asks how the team arrived at the combined sales figure. The analyst follows the sample ledger through the calculation, reruns the checks and identifies which decisions still need a business reviewer. This record brings those steps together for the handover.
+
 [Source](https://github.com/pravin-pn/Analytics/tree/main/sales) → posted lines → Monday totals → division review → business acceptance.
 
 Run `python sales/report.py` and `python -B -m unittest discover -s sales` from the repository root. Three checks passed for weekly totals, duplicate IDs and Sunday attribution. No business approval or production deployment is claimed.

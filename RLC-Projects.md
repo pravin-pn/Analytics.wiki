@@ -2,6 +2,8 @@
 
 # RLC Projects
 
+**Fictional example** — For a quarterly territory review, the manager starts with dealer activity and then checks lending balances. The two reports use different dates, so the analyst first confirms which transactions belong to the review period and which loans were still open at its end.
+
 ## [Dealer Report](Dealer-Report)
 
 How should transactions be assigned to dealers?

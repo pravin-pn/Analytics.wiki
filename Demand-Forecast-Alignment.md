@@ -2,6 +2,8 @@
 
 # Demand Forecast Alignment
 
+**Fictional example** — The commercial forecast includes 300 promotional units that the supply planner cannot find in the approved plan. Comparing versions by product, location and week reveals that the promotion was added after the last planning cutoff. The two owners decide whether to reopen the plan.
+
 ## Requirements
 
 Which demand plans should be compared?

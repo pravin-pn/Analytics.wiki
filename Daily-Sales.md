@@ -2,6 +2,8 @@
 
 # Daily Sales
 
+**Fictional example** — The morning report shows 120 units sold yesterday. Ten units were credited after the store closed. Before explaining the change to the regional manager, the analyst checks which business day receives the credit and whether the overnight refresh included it.
+
 ## Requirements
 
 Which date determines the sales day?
